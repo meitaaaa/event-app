@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* SMKN 4 BOGOR Theme Colors */
+:root {
+  --primary-purple: #8B5CF6;
+  --secondary-purple: #A855F7;
+  --dark-purple: #6D28D9;
+  --teal-accent: #14B8A6;
+  --orange-accent: #F97316;
+  --dark-bg: #1F2937;
+  --card-bg: rgba(255, 255, 255, 0.1);
+  --text-light: #F9FAFB;
+  --text-gray: #9CA3AF;
+}
